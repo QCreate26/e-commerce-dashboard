@@ -1,4 +1,4 @@
-# [Project Title: e.g., Executive E-Commerce Sales & Profitability Analysis]
+# [Executive E-Commerce Sales & Profitability Analysis]
 
 ![Project Banner or Dashboard Screenshot](docs/dashboard_preview.png)
 
